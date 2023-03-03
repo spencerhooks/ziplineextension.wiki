@@ -41,4 +41,9 @@ Clicking this button will send the request to the server to create your short li
 The information button on the page can be used to get more information while in the app.
 
 # Notes
-_Security Note: The API token is stored in storage.sync. Google does not recommend this for sensitive data, but their solution is to use storage.session, which is deleted when you close the browser. That's not very user friendly and would mean having to add your token after each browser start. If you're worried about this security issue don't use the extension. Any ideas for a better solution?_
+### Security Note
+The API token is stored in storage.sync. Google does not recommend this for sensitive data, but their solution is to use storage.session, which is deleted when you close the browser. That's not very user friendly and would mean having to add your token after each browser start. If you're worried about this security issue don't use the extension. Any ideas for a better solution?
+
+### Attribution
+<a target="_blank" href="https://icons8.com/icon/2969/settings">Settings</a> icon by <a target="_blank" href="https://icons8.com">Icons8</a> <br>
+<a target="_blank" href="https://icons8.com/icon/7703/cancel">Cancel</a> icon by <a target="_blank" href="https://icons8.com">Icons8</a>
