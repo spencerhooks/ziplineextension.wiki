@@ -1,5 +1,3 @@
-# Zipline Browser Extension
-
 ## Overview
 This is a community-developed browser plugin for creating short URLs using [Zipline](https://zipline.diced.tech/) (meaning I only wrote this extension and did not write Zipline). Zipline is an open-source, self-hosted file upload server that is used for sharing images, short links, text files, etc. You can host it yourself, have full control of your data privacy, and replace services like Imgur, Bitly, and Pastebin. 
 
